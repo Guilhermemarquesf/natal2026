@@ -1,0 +1,6 @@
+{
+  "name": "Natal & 2027 Mágico - Mensagens e Bênçãos",
+  "description": "Um site de Natal e Ano Novo personalizado, interativo e com bênçãos para toda a família.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
