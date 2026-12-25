@@ -184,12 +184,12 @@ export default function App() {
   };
 
   return (
-    <div className="min-h-screen bg-gradient-to-b from-red-950 via-slate-900 to-emerald-950 text-white relative overflow-x-hidden font-sans">
+    <div className="min-h-screen christmas-bg text-white relative overflow-x-hidden font-sans">
       {/* Snowfall Canvas */}
-      <canvas id="snowCanvas" className="absolute inset-0 pointer-events-none z-10" />
+      <canvas id="snowCanvas" className="fixed inset-0 pointer-events-none z-10" />
 
       {/* Top Floating Header */}
-      <header className="relative z-20 container mx-auto px-4 py-4 flex flex-wrap items-center justify-between border-b border-red-500/20 backdrop-blur-md bg-black/30 sticky top-0">
+      <header className="relative z-20 container mx-auto px-4 py-4 flex flex-wrap items-center justify-between border-b border-red-500/20 backdrop-blur-md bg-[#140709]/80 sticky top-0">
         <div className="flex items-center gap-3">
           <div className="w-10 h-10 rounded-full bg-red-600 flex items-center justify-center shadow-lg shadow-red-600/50 animate-pulse">
             <TreePine className="w-6 h-6 text-white" />
@@ -219,7 +219,7 @@ export default function App() {
 
       {/* Main Hero Banner */}
       <section className="relative z-20 container mx-auto px-4 py-12 md:py-20 text-center">
-        <div className="max-w-4xl mx-auto backdrop-blur-xl bg-white/5 border border-amber-500/30 rounded-3xl p-8 md:p-12 shadow-2xl shadow-red-950/80 relative overflow-hidden">
+        <div className="max-w-4xl mx-auto backdrop-blur-xl hero-card border border-amber-500/30 rounded-3xl p-8 md:p-12 shadow-2xl shadow-black/60 relative overflow-hidden">
           {/* Glowing background circles */}
           <div className="absolute -top-24 -left-24 w-72 h-72 bg-red-600/20 rounded-full blur-3xl pointer-events-none" />
           <div className="absolute -bottom-24 -right-24 w-72 h-72 bg-emerald-600/20 rounded-full blur-3xl pointer-events-none" />
@@ -290,8 +290,8 @@ export default function App() {
                 onClick={() => openGift(idx)}
                 className={`cursor-pointer rounded-2xl p-6 border transition-all duration-300 transform hover:-translate-y-2 flex flex-col items-center text-center shadow-xl ${
                   isOpened 
-                    ? "bg-slate-900/90 border-amber-500/50 shadow-amber-500/10" 
-                    : "bg-gradient-to-b from-red-900/80 to-red-950/90 border-red-500/40 shadow-red-950/50 animate-pulse"
+                    ? "bg-[#0f172a]/90 border-amber-500/50 shadow-amber-500/10" 
+                    : "bg-[#450a0a]/90 border-red-500/40 shadow-black/50 animate-pulse"
                 }`}
               >
                 <div className="w-16 h-16 rounded-2xl bg-amber-500/20 border border-amber-400/40 flex items-center justify-center mb-4 relative">
@@ -314,7 +314,7 @@ export default function App() {
 
       {/* Santa Claus Interactive Letter Section */}
       <section className="relative z-20 container mx-auto px-4 py-12 max-w-4xl">
-        <div className="backdrop-blur-xl bg-gradient-to-br from-red-950/70 via-slate-900/90 to-emerald-950/70 border border-amber-500/30 rounded-3xl p-8 md:p-10 shadow-2xl">
+        <div className="backdrop-blur-xl santa-card border border-amber-500/30 rounded-3xl p-8 md:p-10 shadow-2xl">
           <div className="text-center mb-8">
             <div className="inline-flex items-center justify-center w-14 h-14 rounded-full bg-red-600/30 border border-red-500/50 text-red-400 mb-3 shadow-lg">
               🎅
